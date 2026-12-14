@@ -3,7 +3,7 @@
  i'm a student from china,a confident and capable university student with a passion for learning and problem-solving. I thrive in dynamic environments, enjoy tackling challenges, and am excited to make a meaningful impact with my skills and dedication.
 
  
-Contact me on Twitter：[barrynbsw](https://twitter.com/barrynbsw?s=09)
+Contact me on Twitter：[barrynbsw]
 
 LeetCode:[国服第一阿卡丽](https://leetcode.cn/u/bold-engelbart3k5/)
 
